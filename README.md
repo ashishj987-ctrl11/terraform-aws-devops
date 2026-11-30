@@ -1,3 +1,4 @@
 # Terraform AWS DevOps Journey
 - Sun Nov 29 23:24:16 UTC 2026: Installed Terraform and initialized workspace
 - Sun Nov 29 23:47:29 UTC 2026: Created Day 1 EC2 Terraform configuration
+- Mon Nov 30 00:07:08 UTC 2026: Successfully deployed and destroyed Day 1 EC2 instance using IAM Role
